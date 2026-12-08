@@ -1,2 +1,2 @@
 hello
-bit
+Bit
